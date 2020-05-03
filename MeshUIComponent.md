@@ -6,7 +6,7 @@ It store some generic information about any sub-component: id, parent, children.
 MeshUIComponent also has a "set" method, which updates the component properties, take actions accordingly if necessary, then call the update function of the component whose parameters changed. **All the sub-components internally call MeshUIComponent.set() with the parameters you pass when constructing a new instance, so you should try to pass all the parameters on construction if possible, for better performance.**
 
 ```javascript
-component.set({
+MeshUIComponent.set({
    attribute: value,
 });
 ```
