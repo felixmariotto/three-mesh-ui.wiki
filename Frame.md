@@ -1,1 +1,2 @@
-overview
+Simple function that returns a [Three.Mesh](https://github.com/mrdoob/three.js/blob/dev/src/objects/Mesh.js) constructed from a THREE.PlaneBufferGeometry.    
+It takes _width, height, material_ as arguments.
