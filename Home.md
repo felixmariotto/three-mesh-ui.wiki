@@ -1,6 +1,8 @@
 # three-mesh-ui wiki
 
-API documentation
+Getting started
+
+[API documentation](https://github.com/felixmariotto/three-mesh-ui/wiki/API-documentation)
 
 Roadmap
 
