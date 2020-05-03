@@ -4,28 +4,28 @@
 
 ### Components
 
-Block
+[Block](https://github.com/felixmariotto/three-mesh-ui/wiki/Block)
 
-Text
+[Text](https://github.com/felixmariotto/three-mesh-ui/wiki/Text)
 
 ### Core
 
-BoxComponent
+[BoxComponent](https://github.com/felixmariotto/three-mesh-ui/wiki/BoxComponent)
 
-FontLibrary
+[FontLibrary](https://github.com/felixmariotto/three-mesh-ui/wiki/FontLibrary)
 
-InlineComponent
+[InlineComponent](https://github.com/felixmariotto/three-mesh-ui/wiki/InlineComponent)
 
-InlineManager
+[InlineManager](https://github.com/felixmariotto/three-mesh-ui/wiki/InlineManager)
 
-MeshUIComponent
+[MeshUIComponent](https://github.com/felixmariotto/three-mesh-ui/wiki/MeshUIComponent)
 
 ### Depictions
 
-Frame
+[Frame](https://github.com/felixmariotto/three-mesh-ui/wiki/Frame)
 
 ### Utils
 
-DeepDelete
+[DeepDelete](https://github.com/felixmariotto/three-mesh-ui/wiki/DeepDelete)
 
-Defaults
+[Defaults](https://github.com/felixmariotto/three-mesh-ui/wiki/Defaults)
