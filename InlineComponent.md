@@ -1,3 +1,3 @@
 InlineComponent -> [MeshUIComponent](https://github.com/felixmariotto/three-mesh-ui/wiki/MeshUIComponent)
 
-overview
+will probably be removed later
