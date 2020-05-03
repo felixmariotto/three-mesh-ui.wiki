@@ -1,5 +1,15 @@
-### What comes next : 
+## What comes next : 
 
-- buttons
-- animations
-- scrolling
+### Big features :
+
+- Buttons
+- Animations
+- Scrolling
+- Virtual keyboard
+- InstancedText (a more performing Text component to quickly update inner text)
+
+### Nice addons :
+
+- Rounded Edges
+- Fix discrepancies of line heights (make line heights according to the characters in a line, not the font dimension)
+- Garnished fonts directory
