@@ -6,4 +6,4 @@ Getting started
 
 [Roadmap](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap)
 
-Contributing
+[Contributing](https://github.com/felixmariotto/three-mesh-ui/wiki/Contributing)
