@@ -1,1 +1,2 @@
-overview
+Keeps records of all the loaded fonts, which components use which font, and load new fonts if necessary.   
+When a component is set with _fontFamily_ among its attributes, its update is not triggered right away, but delegated to FontLibrary that trigger it when the font is loaded and available.
