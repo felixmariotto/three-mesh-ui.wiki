@@ -4,6 +4,6 @@ Getting started
 
 [API documentation](https://github.com/felixmariotto/three-mesh-ui/wiki/API-documentation)
 
-Roadmap
+[Roadmap](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap)
 
 Contributing
