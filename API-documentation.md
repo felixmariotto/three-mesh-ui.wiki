@@ -1,7 +1,3 @@
-# three-mesh-ui wiki
-
-## API documentation
-
 ### Components
 
 [Block](https://github.com/felixmariotto/three-mesh-ui/wiki/Block)
