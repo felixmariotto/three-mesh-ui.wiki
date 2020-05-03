@@ -1,8 +1,3 @@
-# three-mesh-ui
-
-## InlineComponent
-InlineComponent -> MeshUIComponent
-
-### Overview
+InlineComponent -> [MeshUIComponent](https://github.com/felixmariotto/three-mesh-ui/wiki/MeshUIComponent)
 
 overview
