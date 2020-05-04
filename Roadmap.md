@@ -13,3 +13,4 @@
 - Rounded Edges
 - Fix discrepancies of line heights (make line heights according to the characters in a line, not the font dimension)
 - Garnished fonts directory
+- Text selection - copy to clipboard
