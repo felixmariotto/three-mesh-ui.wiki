@@ -1,3 +1,6 @@
+## By the end of this tutorial, you will know how to create this kind of panel in your Three.js projects : 
+
+
 ## setup
 
 What you need before to get started :     
@@ -89,4 +92,53 @@ loader.load('./assets/spiny_bush_viper.jpg', (texture)=> {
 	});
 
 });
+```
+
+## add text
+
+- Before to add text to a Block, it needs a font. Add a font : 
+```javascript
+container.set({
+	fontFamily: './assets/helvetiker_regular.typeface.json'
+});
+```
+Note that when a Block does not have any font assigned, it look at the parent's font, that's why we are assigning this font to the `container` Block.
+To create you own typeface fonts, you can use [this online converter.](https://gero3.github.io/facetype.js/)
+
+- Add a Text component with some content : 
+```javascript
+const text = new ThreeMeshUI.Text({
+	content: 'The spiny bush viper is known for its extremely keeled dorsal scales.'
+});
+
+textBlock.appendChild( text );
+```
+
+## style the text
+
+- Set the font material and size : 
+```javascript
+text.set({
+	fontMaterial: new THREE.MeshBasicMaterial({ color: 0xd2ffbd }),
+	fontSize: 0.04
+});
+```
+
+- Tell the text container where to render the text : 
+```javascript
+textBlock.set({
+	alignContent: 'right', // could be 'center' or 'left'
+	justifyContent: 'end', // could be 'center' or 'start'
+	padding: 0.03
+});
+```
+
+## add more text to the same paragraph
+```javascript
+textBlock.appendChild(
+	new ThreeMeshUI.Text({
+		content: ' Mind your fingers.',
+		fontMaterial: new THREE.MeshBasicMaterial({ color: 0xefffe8 })
+	})
+);
 ```
