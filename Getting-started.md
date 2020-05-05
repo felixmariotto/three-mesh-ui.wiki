@@ -1,5 +1,6 @@
 ## By the end of this tutorial, you will know how to create this kind of panel in your Three.js projects : 
 
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/07.jpg)
 
 ## setup
 
@@ -21,6 +22,9 @@ As **three-mesh-ui** is designed to work on top of a normal three.js workflow, w
 By the end of this step, you have a working minimal three.js VR app, that you can run locally by inputing **`npm start`** in your terminal in the app directory, which should open a window of your default browser at the adress **`http://localhost:8080/`**
 
 It is VR-ready, so if you visit this page with a VR headset, you can press the "Enter VR" button and start immersion.
+
+You should see this :     
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/01.jpg)
 
 ## install _three-mesh-ui_
 
@@ -52,6 +56,9 @@ const container = ThreeMeshUI.Block({
 uiContainer.add( container.threeOBJ );
 ```
 
+This is what you should see :      
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/02.jpg)
+
 ## add sub-blocks
 
 - Create two new blocks, that will contain a picture and some text : 
@@ -71,6 +78,9 @@ const textBlock = ThreeMeshUI.Block({
 
 container.appendChild( imageBlock, textBlock );
 ```
+
+This is what you should see :     
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/03.jpg)
 
 ## add an image to a block
 
@@ -94,6 +104,9 @@ loader.load('./assets/spiny_bush_viper.jpg', (texture)=> {
 });
 ```
 
+This is what you should see :     
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/04.jpg)
+
 ## add text
 
 - Before to add text to a Block, it needs a font. Add a font : 
@@ -114,6 +127,9 @@ const text = new ThreeMeshUI.Text({
 textBlock.appendChild( text );
 ```
 
+This is what you should see :     
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/05.jpg)
+
 ## style the text
 
 - Set the font material and size : 
@@ -133,6 +149,9 @@ textBlock.set({
 });
 ```
 
+This is what you should see :     
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/06.jpg)
+
 ## add more text to the same paragraph
 ```javascript
 textBlock.appendChild(
@@ -142,3 +161,10 @@ textBlock.appendChild(
 	})
 );
 ```
+
+This is what you should see :     
+![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/07.jpg)
+
+## that's it
+It's all it takes to add user interfaces to your VR experiences.   
+Now that you grasped the basics, you can learn more advanced technics by [browsing the examples](https://three-mesh-ui.herokuapp.com) and studying their code.
