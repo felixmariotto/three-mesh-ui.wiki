@@ -43,8 +43,50 @@ scene.add( uiContainer );
 - Create a Block and add it to the THREE.Group : 
 ```javascript
 const container = ThreeMeshUI.Block({
-	height: 1,
+	height: 1.5,
 	width: 1
 });
 uiContainer.add( container.threeOBJ );
+```
+
+## add sub-blocks
+
+- Create two new blocks, that will contain a picture and some text : 
+```javascript
+const imageBlock = ThreeMeshUI.Block({
+	height: 1,
+	width: 1,
+	offset: 0.1 // distance separating the inner block from its parent
+});
+
+const textBlock = ThreeMeshUI.Block({
+	height: 0.4,
+	width: 0.8,
+	margin: 0.05, // like in CSS, horizontal and vertical distance from neighbour
+	offset: 0.1 // distance separating the inner block from its parent
+});
+
+container.appendChild( imageBlock, textBlock );
+```
+
+## add an image to a block
+
+- Instantiate a THREE.TextureLoader : 
+```javascript
+const loader = new THREE.TextureLoader();
+```
+
+- Load an image, then create a new material and pass it to a Block as `backgroundMaterial` attribute :
+```javascript
+loader.load('./assets/spiny_bush_viper.jpg', (texture)=> {
+
+	const material = new THREE.MeshBasicMaterial({
+		map: texture
+	});
+
+	imageBlock.set({
+		backgroundMaterial: material
+	});
+
+});
 ```
