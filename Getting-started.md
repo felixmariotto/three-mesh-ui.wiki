@@ -5,7 +5,7 @@ What you need before to get started :
 [- NPM (package manager for node.js)](https://www.npmjs.com/get-npm)    
 [- GIT (version control manager)](https://www.linode.com/docs/development/version-control/how-to-install-git-on-linux-mac-and-windows/)
 
-## get the minimal three.js app
+## get the minimal _three.js_ app
 
 As **three-mesh-ui** is designed to work on top of a normal three.js workflow, we will start this tutorial by cloning a minimal Three.js VR application.
 
@@ -19,7 +19,32 @@ By the end of this step, you have a working minimal three.js VR app, that you ca
 
 It is VR-ready, so if you visit this page with a VR headset, you can press the "Enter VR" button and start immersion.
 
-## install three.js and three-mesh-ui
+## install _three-mesh-ui_
 
-- In your terminal, input **`npm install three three-mesh-ui`**, which will download everything you need to build compelling VR experiences.
+- In your terminal, input **`npm install three-mesh-ui`**, which will install three-mesh-ui in the node_modules directory as a dependency of your project.
 
+- In your preferred code editor, open `src/index.js`, which contains the entirety of the Three.js code of this app, we will only work on this file.
+
+## create a _three-mesh-ui_ panel
+
+- Near the import statements at the top of the file, **import three-mesh-ui** :    
+```javascript
+import ThreeMeshUI from 'three-mesh-ui'
+```
+
+- In global scope, after `scene.add( room );`, create a THREE.Group, that will contain the entirety of the panel we will create, then position it so it is visible from the camera point of view : 
+```javascript
+const uiContainer = new THREE.Group();
+uiContainer.position.set( 0, 1, -1.8 );
+uiContainer.rotation.x = -0.55;
+scene.add( uiContainer );
+```
+
+- Create a Block and add it to the THREE.Group : 
+```javascript
+const container = ThreeMeshUI.Block({
+	height: 1,
+	width: 1
+});
+uiContainer.add( container.threeOBJ );
+```
