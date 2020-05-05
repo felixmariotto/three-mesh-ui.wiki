@@ -6,7 +6,7 @@
 - Animations
 - Scrolling
 - Virtual keyboard
-- InstancedText (a more performing Text component to quickly update inner text)
+- InstancedText (a more performing Text component to quickly update inner text, with some drawbacks)
 
 ### Nice addons :
 
