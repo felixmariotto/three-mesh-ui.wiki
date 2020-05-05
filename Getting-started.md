@@ -15,11 +15,11 @@ As **three-mesh-ui** is designed to work on top of a normal three.js workflow, w
 
 - Go to [**this repository**](https://github.com/felixmariotto/minimal-three-vr-app), click on `Clone or download`, and copy the url which appears.
 
-- Open a terminal on your computer (command prompt) and navigate to the directory where you want your app directory the be, then input `git clone ` + the url you copied.
+- Open a terminal on your computer (command prompt) and navigate to the directory where you want your app directory the be, then type `git clone ` + the url you copied.
 
-- Once the app is cloned, navigate to its directory, then input `npm install` in your terminal.
+- Once the app is cloned, navigate to its directory, then type `npm install` in your terminal.
 
-By the end of this step, you have a working minimal three.js VR app, that you can run locally by inputing **`npm start`** in your terminal in the app directory, which should open a window of your default browser at the adress **`http://localhost:8080/`**
+By the end of this step, you have a working minimal three.js VR app, that you can run locally by typing **`npm start`** in your terminal in the app directory, which should open a window of your default browser at the adress **`http://localhost:8080/`**
 
 It is VR-ready, so if you visit this page with a VR headset, you can press the "Enter VR" button and start immersion.
 
@@ -28,7 +28,7 @@ You should see this :
 
 ## install _three-mesh-ui_
 
-- In your terminal, input **`npm install three-mesh-ui`**, which will install three-mesh-ui in the node_modules directory as a dependency of your project.
+- In your terminal, type **`npm install three-mesh-ui`**, which will install three-mesh-ui in the node_modules directory as a dependency of your project.
 
 - In your preferred code editor, open `src/index.js`, which contains the entirety of the Three.js code of this app, we will only work on this file.
 
