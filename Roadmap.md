@@ -2,7 +2,6 @@
 
 ### Big features :
 
-- Buttons
 - Animations
 - Scrolling
 - Virtual keyboard
@@ -15,5 +14,4 @@
 - Garnished fonts directory
 - Text selection - copy to clipboard
 - Width/height : auto
-- Reducing letters poly count
 - Optimise layout updates
