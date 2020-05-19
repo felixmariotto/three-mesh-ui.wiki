@@ -15,3 +15,7 @@
 - Text selection - copy to clipboard
 - Width/height : auto
 - Optimise layout updates
+
+### Bug Fixes : 
+
+- Font scale don't match across different Text classes, it should match CSS size
