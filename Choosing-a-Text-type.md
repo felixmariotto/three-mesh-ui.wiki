@@ -23,5 +23,18 @@ More about MSDF here : https://github.com/Chlumsky/msdfgen
 
 ## Geometry text
 
-Facetype converter for "geometry" text : 
-https://gero3.github.io/facetype.js/
+Geometry text is relatively expensive in CPU resource.    
+
+**It creates a glyph geometry for each of the glyphs of your text. Depending on the font you uploaded, glyphs can be made of up to 400 vectors each, so drawing a lot of text with Geometry text is not a good idea.**
+
+**However, you can use Geometry text if you want to use a custom material for your fonts.**
+```javascript
+const container = ThreeMeshUI.Text({
+	textType: "geometry",
+	fontFamily: './assets/helvetiker_regular.typeface.json',
+	fontMaterial: myCoolMaterial
+});
+```
+This type of text must be used with a facetype font.
+
+Facetype converter for Geometry text :  https://gero3.github.io/facetype.js/
