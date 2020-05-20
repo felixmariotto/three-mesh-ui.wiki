@@ -1,5 +1,27 @@
+## MSDF text
+
+_Multi-channel signed distance field_ is a texture representation that can be used along with a shader to draw sharp shapes from low resolution images. In our implementation of MSDF text, each glyph is a four-vectors plane with an MSDF texture mapped on it. At run-time, a shader compute the right pixel color and transparency from this texture.
+
+This means that your text is composed of relatively few vectors, **it saves CPU time and improves overall performance greatly for big texts. However, it can't be used with a custom material.**
+
+In order to create MSDF texts, your components must be assigned an MSDF font **and** an MSDF texture, like so : 
+```javascript
+const container = ThreeMeshUI.Text({
+	textType: "MSDF",
+	fontFamily: './assets/Roboto-msdf.json',
+	fontTexture: './assets/Roboto-msdf.png'
+});
+```
+
+Note that MSDF is the default textType, so you only need to manually set textType when you want to override another textType setting, higher in the component tree.
+
+Live demo : https://three-mesh-ui.herokuapp.com/#msdf_text
+
+TTF/MSDF converter : https://msdf-bmfont.donmccurdy.com (produce both font and texture file)
+
+More about MSDF here : https://github.com/Chlumsky/msdfgen
+
+## Geometry text
+
 Facetype converter for "geometry" text : 
 https://gero3.github.io/facetype.js/
-
-MSDF converter for "MSDF" text : 
-https://msdf-bmfont.donmccurdy.com
