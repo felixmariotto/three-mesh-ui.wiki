@@ -109,10 +109,11 @@ This is what you should see :
 
 ## add text
 
-- Before to add text to a Block, it needs a font. Add a font : 
+- Before to add text to a Block, it needs a font. Add a font and choose a text type : 
 ```javascript
 container.set({
-	fontFamily: './assets/helvetiker_regular.typeface.json'
+	fontFamily: './assets/helvetiker_regular.typeface.json',
+        textType: "geometry"
 });
 ```
 Note that when a Block does not have any font assigned, it look at the parent's font, that's why we are assigning this font to the `container` Block.
