@@ -39,21 +39,23 @@ You should see this :
 import ThreeMeshUI from 'three-mesh-ui'
 ```
 
-- In global scope, after `scene.add( room );`, create a THREE.Group, that will contain the entirety of the panel we will create, then position it so it is visible from the camera point of view : 
+- You must tell three-mesh-ui when to update. Just add this line at the beginning of the `loop` function:
 ```javascript
-const uiContainer = new THREE.Group();
-uiContainer.position.set( 0, 1, -1.8 );
-uiContainer.rotation.x = -0.55;
-scene.add( uiContainer );
+ThreeMeshUI.update();
 ```
 
-- Create a Block and add it to the THREE.Group : 
+**From now on, we will only write in the `makeUI()` function.**
+
+- Create a `Block`, position it, rotate it, then add it to the `THREE.Scene` : 
 ```javascript
 const container = ThreeMeshUI.Block({
 	height: 1.5,
 	width: 1
 });
-uiContainer.add( container.threeOBJ );
+
+container.position.set( 0, 1, -1.8 );
+container.rotation.x = -0.55;
+scene.add( container );
 ```
 
 This is what you should see :      
@@ -76,7 +78,7 @@ const textBlock = ThreeMeshUI.Block({
 	offset: 0.1 // distance separating the inner block from its parent
 });
 
-container.appendChild( imageBlock, textBlock );
+container.add( imageBlock, textBlock );
 ```
 
 This is what you should see :     
@@ -112,12 +114,13 @@ This is what you should see :
 - Before to add text to a Block, it needs a font. Add a font and choose a text type : 
 ```javascript
 container.set({
-	fontFamily: './assets/helvetiker_regular.typeface.json',
-        textType: "geometry"
+	fontFamily: './assets/Roboto-msdf.json',
+	fontTexture: './assets/Roboto-msdf.png',
 });
 ```
-Note that when a Block does not have any font assigned, it look at the parent's font, that's why we are assigning this font to the `container` Block.
-To create you own typeface fonts, you can use [this online converter.](https://gero3.github.io/facetype.js/)
+Note that when a Block does not have any font assigned, it look at the parent's font, that's why we are assigning this font to the `container` Block.    
+
+[Learn more about text types and how to create your own fonts.](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type)
 
 - Add a Text component with some content : 
 ```javascript
@@ -125,11 +128,8 @@ const text = new ThreeMeshUI.Text({
 	content: 'The spiny bush viper is known for its extremely keeled dorsal scales.'
 });
 
-textBlock.appendChild( text );
+textBlock.add( text );
 ```
-
-This is what you should see :     
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/05.jpg)
 
 ## style the text
 
@@ -155,10 +155,11 @@ This is what you should see :
 
 ## add more text to the same paragraph
 ```javascript
-textBlock.appendChild(
+textBlock.add(
 	new ThreeMeshUI.Text({
 		content: ' Mind your fingers.',
-		fontMaterial: new THREE.MeshBasicMaterial({ color: 0xefffe8 })
+		fontSize: 0.07,
+		fontColor: new THREE.Color( 0xefffe8 )
 	})
 );
 ```
