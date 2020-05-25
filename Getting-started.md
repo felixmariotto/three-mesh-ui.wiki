@@ -2,6 +2,8 @@
 
 ![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/07.jpg)
 
+[**live demo of the above scene**](https://three-mesh-ui.herokuapp.com/#tutorial_result)
+
 ## setup
 
 What you need before to get started :     
@@ -169,4 +171,7 @@ This is what you should see :
 
 ## that's it
 It's all it takes to add user interfaces to your VR experiences.   
+The final code of this tutorial is available [here](https://github.com/felixmariotto/three-mesh-ui/blob/master/examples/tutorial_result.js), and a live demo is available [here](https://three-mesh-ui.herokuapp.com/#tutorial_result).    
+
 Now that you grasped the basics, you can learn more advanced technics by [browsing the examples](https://three-mesh-ui.herokuapp.com) and studying their code.
+It is helpful to read [this article](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type) to learn more about the different types of texts and their respective benefits.
