@@ -8,3 +8,14 @@ The basic building block of the library, it can be added directly to the `THREE.
 
 **Keyboard:**   
 High-level component, it is constituted of `Blocks` and `Texts` components to provide a keyboard. To interact with the keys, you will want to use the `setupState` and `setState` methods of the keys. The `Keyboard` component has two special properties, `panels` and `keys`, assigned with arrays filled with the keyboard's inner `Blocks`.
+
+## What is a three-mesh-ui component ?
+
+Internally, all components, whether `Text`, `Block` or `Keyboard` have something important in common : they inherit from [`MeshUIComponent`](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/MeshUIComponent.js).     
+MeshUIComponent is the core of this library, here we will look more closely into its methods (accessible from any component).
+
+MeshUIComponent.set
+
+MeshUIComponent.setupState
+
+MeshUIComponent.setState
