@@ -111,6 +111,12 @@ More about this [here](https://three-mesh-ui.herokuapp.com/#background_size).
 The attributes bellow will only trigger a paint update, which is faster than a layout update.   
 If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
 
-- __fontMaterial:__ gergregreger
-- __offset:__ regregregregre
-- __backgroundMaterial:__ egregregreg
+- __fontMaterial:__    
+Material to be user with the text meshes.   
+Only effective on `geometry`type `Text`.   
+
+- __offset:__    
+Distance on the Z direction between this component and its parent.   
+
+- __backgroundMaterial:__    
+Material to be used for the background panel.   
