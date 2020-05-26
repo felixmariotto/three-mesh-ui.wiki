@@ -30,3 +30,28 @@ Creates a `state` with parameters, that is recorded internally and that you will
 
 **`MeshUIComponent.setState( state )`**    
 Set a saved state as this component's current state, and update its attributes with the attributes you passed in `setupState`. When you call `setState`, it calls the callback you passed in `setupState`.
+
+## Attributes
+
+Attributes are a component's parameters. You should avoid setting them directly (`component.attribute = value`), unless you manually call `component.update` with the right parameters (see above). The easiest way to use this library is to set attributes with `component.set` and `component.setupState` + `component.setState`.
+
+### List of attributes
+
+- _width:_ grgregregre
+- _height:_ gregregerger
+- _padding:_ gregregerger
+- _margin:_ gregregerger
+- _contentDirection:_ gregregerger
+- _alignContent:_ gregregerger
+- _justifyContent:_ gergregreger
+- _content:_ gergrgergre
+- _interLine:_ grgregregregre
+- _textType:_ gregrgergergre
+- _fontColor:_ erggergergre
+- _fontOpacity:_ gregreger
+- _borderRadius:_ gregregergre
+
+These attributes bellow will only trigger a paint update, which is more efficient. If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
+- _fontMaterial:_ gergregreger
+- _offset:_ regregregregre
+- _backgroundMaterial:_ egregregreg
