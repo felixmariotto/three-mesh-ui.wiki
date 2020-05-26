@@ -1,1 +1,0 @@
-Simple recursive function that delete every children of an [Three.Object3D](https://github.com/mrdoob/three.js/blob/dev/src/core/Object3D.js), and dispose of any geometry and material encountered.
