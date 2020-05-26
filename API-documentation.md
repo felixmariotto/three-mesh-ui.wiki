@@ -38,12 +38,25 @@ Attributes are a component's parameters. You should avoid setting them directly 
 ### List of attributes
 
 - __width:__    
-width of the component.   
+Width of the component.   
 Value in world units.   
-Not effective on inline components
-- __height:__ height of the component. Value in world units. Not effective on inline components
-- __padding:__ space between the component border and its content outer border. Not effective on inline components
-- __margin:__ space between the component border and outer or neighbours components outer border. Not effective on inline components
+Not effective on inline components.
+
+- __height:__    
+Height of the component.   
+Value in world units.   
+Not effective on inline components   .
+
+- __padding:__    
+Space between the component border and its content outer border.   
+Value in world units.   
+Not effective on inline components.
+
+- __margin:__    
+Space between the component border and outer or neighbours components outer border.   
+Value in world units.   
+Not effective on inline components.   
+
 - __contentDirection:__ direction 
 - __alignContent:__ gregregerger
 - __justifyContent:__ gergregreger
