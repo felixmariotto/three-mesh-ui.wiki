@@ -29,3 +29,4 @@ Creates a `state` with parameters, that is recorded internally and that you will
 - _onSet (function)_ : callback function, called when the state is set
 
 **`MeshUIComponent.setState( state )`**    
+Set a saved state as this component's current state, and update its attributes with the attributes you passed in `setupState`. When you call `setState`, it calls the callback you passed in `setupState`.
