@@ -37,21 +37,24 @@ Attributes are a component's parameters. You should avoid setting them directly 
 
 ### List of attributes
 
-- _width:_ grgregregre
-- _height:_ gregregerger
-- _padding:_ gregregerger
-- _margin:_ gregregerger
-- _contentDirection:_ gregregerger
-- _alignContent:_ gregregerger
-- _justifyContent:_ gergregreger
-- _content:_ gergrgergre
-- _interLine:_ grgregregregre
-- _textType:_ gregrgergergre
-- _fontColor:_ erggergergre
-- _fontOpacity:_ gregreger
-- _borderRadius:_ gregregergre
+- __width:__    
+width of the component.   
+Value in world units.   
+Not effective on inline components
+- __height:__ height of the component. Value in world units. Not effective on inline components
+- __padding:__ space between the component border and its content outer border. Not effective on inline components
+- __margin:__ space between the component border and outer or neighbours components outer border. Not effective on inline components
+- __contentDirection:__ direction 
+- __alignContent:__ gregregerger
+- __justifyContent:__ gergregreger
+- __content:__ gergrgergre
+- __interLine:__ grgregregregre
+- __textType:__ gregrgergergre
+- __fontColor:__ erggergergre
+- __fontOpacity:__ gregreger
+- __borderRadius:__ gregregergre
 
-These attributes bellow will only trigger a paint update, which is more efficient. If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
-- _fontMaterial:_ gergregreger
-- _offset:_ regregregregre
-- _backgroundMaterial:_ egregregreg
+The attributes bellow will only trigger a paint update, which is more efficient. If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
+- __fontMaterial:__ gergregreger
+- __offset:__ regregregregre
+- __backgroundMaterial:__ egregregreg
