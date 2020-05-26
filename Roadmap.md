@@ -1,21 +1,19 @@
+I very much need help for this project, do send me pull requests if you added an interesting feature.   
+You can also look at the roadmap bellow, and post an issue to know how you can help with one of the items of this list.    
+
 ## What comes next : 
 
 ### Big features :
 
-- Animations
-- Scrolling
-- Virtual keyboard
+- Scrolling in-Block
 - InstancedText (a more performing Text component to quickly update inner text, with some drawbacks)
 - justifyContent: 'space-between' and 'space-evenly'
 
 ### Nice addons :
 
-- Rounded Edges
-- Fix discrepancies of line heights (make line heights according to the characters in a line, not the font dimension)
 - Garnished fonts directory
 - Text selection - copy to clipboard
 - Width/height : auto
-- Optimise layout updates
 
 ### Bug Fixes : 
 
