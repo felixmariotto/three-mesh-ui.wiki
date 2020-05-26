@@ -14,8 +14,10 @@ High-level component, it is constituted of `Blocks` and `Texts` components to pr
 Internally, all components, whether `Text`, `Block` or `Keyboard` have something important in common : they inherit from [`MeshUIComponent`](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/MeshUIComponent.js).     
 MeshUIComponent is the core of this library, here we will look more closely into its methods (accessible from any component).
 
-MeshUIComponent.set
+**[`MeshUIComponent.update( updateParsing,  updateLayout, updateInner )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L253)**
 
-MeshUIComponent.setupState
+**[`MeshUIComponent.set( options )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L288)**
 
-MeshUIComponent.setState
+**[`MeshUIComponent.setupState( options )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L368)**
+
+**[`MeshUIComponent.setState( state )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L379)**
