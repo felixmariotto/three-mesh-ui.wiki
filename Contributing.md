@@ -1,2 +1,0 @@
-I very much need help for this project, do send me pull requests if you added an interesting feature.   
-You can also look at the [Roadmap](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap), and post an issue to know how you can help with one of the items of this list.
