@@ -40,12 +40,14 @@ Attributes are a component's parameters. You should avoid setting them directly 
 - __width:__    
 Width of the component.   
 Value in world units.   
-Not effective on inline components.
+Not effective on inline components.   
+This attribute does not propagate to children.   
 
 - __height:__    
 Height of the component.   
 Value in world units.   
-Not effective on inline components   .
+Not effective on inline components.   
+This attribute does not propagate to children.   
 
 - __padding:__    
 Space between the component border and its content outer border.   
@@ -61,22 +63,54 @@ Not effective on inline components.
 Similar to CSS `flex-direction`, direction of the `Blocks` inside this component.   
 Can be `row`, `row-reverse`, `column`, `column-reverse`.   
 Not effective on inline components.   
+This attribute does not propagate to children.   
 
 - __alignContent:__   
 Position the `Blocks` inside this components in the direction perpendicular to the direction of `contentDirection`.   
 If `contentDirection` is `row` or `row-reverse`, then `alignContent` can be `top`, `center` or `bottom`.   
 If `contentDirection` is `column` or `column-reverse`, then `alignContent` can be `right`, `center` or `left`.   
 Not effective on inline components.   
+This attribute does not propagate to children.   
 
-- __justifyContent:__ gergregreger
-- __content:__ gergrgergre
-- __interLine:__ grgregregregre
-- __textType:__ gregrgergergre
-- __fontColor:__ erggergergre
-- __fontOpacity:__ gregreger
-- __borderRadius:__ gregregergre
+- __justifyContent:__    
+Position the `Blocks` inside this components along the direction of `contentDirection`.   
+Can be `start`, `center` or `end`.   
+Not effective on inline components.   
+This attribute does not propagate to children.   
 
-The attributes bellow will only trigger a paint update, which is more efficient. If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
+- __content:__    
+String representing the text content of this component.   
+Only useful on a Text component.   
+This attribute does not propagate to children.   
+
+- __interLine:__    
+Distance between each lines of inline components inside this component.   
+Not effective on an inline component, it is the parent component that compute the positions of inline components.   
+
+- __textType:__    
+Text type to be displayed.   
+Can be `geometry` or `msdf` (the default)   
+More about this [here](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type)   
+
+- __fontColor:__    
+Font color. Only effective on `msdf` text (so far).   
+
+- __fontOpacity:__    
+Font opacity. Only effective on `msdf` text (so far).   
+
+- __borderRadius:__    
+Radius of the panel rounded edges.   
+Only effective on `Blocks`.   
+
+- __backgroundSize:__   
+Texture mapping of the panel.   
+Can be `stretch`, `contain` or `cover`.   
+More about this [here](https://three-mesh-ui.herokuapp.com/#background_size).   
+
+
+The attributes bellow will only trigger a paint update, which is faster than a layout update.   
+If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
+
 - __fontMaterial:__ gergregreger
 - __offset:__ regregregregre
 - __backgroundMaterial:__ egregregreg
