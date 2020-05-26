@@ -25,7 +25,7 @@ Set the component's attributes, then call updates according to the type of attri
 **`MeshUIComponent.setupState( options )`**    
 Creates a `state` with parameters, that is recorded internally and that you will later be able to set at runtime with `setState`. It takes an object with the following parameters :   
 - _state (string)_ : name of the new state
-- _attributes (array)_ : array of attributes (`key: value`)
+- _attributes (object)_ : object containing attributes (`attributeName: value`)
 - _onSet (function)_ : callback function, called when the state is set
 
 **`MeshUIComponent.setState( state )`**    
