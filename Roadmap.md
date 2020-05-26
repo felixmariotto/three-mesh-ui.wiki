@@ -14,6 +14,7 @@ You can also look at the roadmap bellow, and post an issue to know how you can h
 - Garnished fonts directory
 - Text selection - copy to clipboard
 - Width/height : auto
+- More keyboard layouts
 
 ### Bug Fixes : 
 
