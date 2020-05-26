@@ -57,8 +57,17 @@ Space between the component border and outer or neighbours components outer bord
 Value in world units.   
 Not effective on inline components.   
 
-- __contentDirection:__ direction 
-- __alignContent:__ gregregerger
+- __contentDirection:__    
+Similar to CSS `flex-direction`, direction of the `Blocks` inside this component.   
+Can be `row`, `row-reverse`, `column`, `column-reverse`.   
+Not effective on inline components.   
+
+- __alignContent:__   
+Position the `Blocks` inside this components in the direction perpendicular to the direction of `contentDirection`.   
+If `contentDirection` is `row` or `row-reverse`, then `alignContent` can be `top`, `center` or `bottom`.   
+If `contentDirection` is `column` or `column-reverse`, then `alignContent` can be `right`, `center` or `left`.   
+Not effective on inline components.   
+
 - __justifyContent:__ gergregreger
 - __content:__ gergrgergre
 - __interLine:__ grgregregregre
