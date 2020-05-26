@@ -6,7 +6,7 @@
 
 [Choosing the right Text type](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type)
 
-[Demos](https://github.com/felixmariotto/three-mesh-ui/wiki/Demos)
+[Live examples](https://three-mesh-ui.herokuapp.com/#basic_setup)
 
 [Roadmap](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap)
 
