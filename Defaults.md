@@ -1,1 +1,0 @@
-List the default values of the lib components
