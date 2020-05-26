@@ -14,13 +14,13 @@ High-level component, it is constituted of `Blocks` and `Texts` components to pr
 Internally, all components, whether `Text`, `Block` or `Keyboard` have something important in common : they inherit from [`MeshUIComponent`](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/MeshUIComponent.js).     
 MeshUIComponent is the core of this library, here we will look more closely into its methods (accessible from any component).
 
-**[`MeshUIComponent.update( updateParsing,  updateLayout, updateInner )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L253)**   
+**`MeshUIComponent.update( updateParsing,  updateLayout, updateInner )`**   
 Schedule an update for this component. It will only happen when you call `ThreeMeshUpdate.update()`.   
 The three parameters are booleans, and correspond to the type of update that you want to schedule.   
 Usage of `update` is advanced and not necessary for a basic usage of three-mesh-ui, since it is called internally by `set`.
 
-**[`MeshUIComponent.set( options )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L288)**
+**`MeshUIComponent.set( options )`**
 
-**[`MeshUIComponent.setupState( options )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L368)**
+**`MeshUIComponent.setupState( options )`**
 
-**[`MeshUIComponent.setState( state )`](https://github.com/felixmariotto/three-mesh-ui/blob/6237e246787b4960cb3a41b51010b2933af15324/src/components/core/MeshUIComponent.js#L379)**
+**`MeshUIComponent.setState( state )`**
