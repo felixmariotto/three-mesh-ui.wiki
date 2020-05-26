@@ -8,6 +8,4 @@
 
 [Live examples](https://three-mesh-ui.herokuapp.com/#basic_setup)
 
-[Roadmap](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap)
-
-[Contributing](https://github.com/felixmariotto/three-mesh-ui/wiki/Contributing)
+[Roadmap & Contributions](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap)
