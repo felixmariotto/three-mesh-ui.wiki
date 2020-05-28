@@ -170,6 +170,9 @@ This is what you should see :
 ![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/07.jpg)
 
 ## that's it
+
+To prepare this app for production, type `npm run build`, and serve the content of the `/dist` folder. (for instance in Github Pages)   
+
 It's all it takes to add user interfaces to your VR experiences.   
 The final code of this tutorial is available [here](https://github.com/felixmariotto/three-mesh-ui/blob/master/examples/tutorial_result.js), and a live demo is available [here](https://three-mesh-ui.herokuapp.com/#tutorial_result).    
 
