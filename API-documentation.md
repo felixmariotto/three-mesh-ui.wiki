@@ -40,13 +40,13 @@ Attributes are a component's parameters. You should avoid setting them directly 
 - __width:__    
 Width of the component.   
 Value in world units.   
-Not effective on inline components.   
+Not effective on Text.   
 This attribute does not propagate to children.   
 
 - __height:__    
 Height of the component.   
 Value in world units.   
-Not effective on inline components.   
+Not effective on Text.   
 This attribute does not propagate to children.   
 
 - __padding:__    
