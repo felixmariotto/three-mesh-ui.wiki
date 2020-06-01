@@ -17,7 +17,8 @@ Note that MSDF is the default textType, so you only need to manually set textTyp
 
 Live demo : https://three-mesh-ui.herokuapp.com/#msdf_text
 
-TTF/MSDF converter : https://msdf-bmfont.donmccurdy.com (produce both font and texture file)
+TTF/MSDF converter : https://msdf-bmfont.donmccurdy.com (produce both font and texture file)   
+Note that if you use this converter, you must create a 512x512 texture in order to contain all the glyphs of the charset provided bellow.
 
 More about MSDF here : https://github.com/Chlumsky/msdfgen
 
@@ -38,3 +39,9 @@ const container = ThreeMeshUI.Text({
 This type of text must be used with a facetype font.
 
 Facetype converter for Geometry text :  https://gero3.github.io/facetype.js/
+
+## Charset
+
+In order to use the `Keyboard` with all the supported keymaps (English, Greek... etc.. ), you must provide font files with all the necessary glyphs. Here is the charset containing all the glyphs that you need in order to use the `Keyboard` component : 
+
+`azertyuiopqsdfghjklmwxcvbnAZERTYUIOPQSDFGHJKLMWXCVBN/\*-+7894561230,;:!?.%$£€={}()[]&~"'#_|°@АаБбВвГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦцЧчШшЩщЪъЫыЬьЭэЮюЯяüÜöÖäÄñÑςερτυθιοπασδφγηξκλζχψωβνμΕΡΤΥΘΙΟΠΑΣΔΦΓΗΞΚΛΖΧΨΩΒΝΜåÅæÆøØ`
