@@ -120,15 +120,28 @@ More about this [here](https://three-mesh-ui.herokuapp.com/#background_size).
 The attributes bellow will only trigger a paint update, which is faster than a layout update.   
 If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
 
-- __fontMaterial:__    
-Material to be user with the text meshes.   
-Only effective on `geometry`type `Text`.   
+- __fontColor:__    
+Color of the text.   
+It does not bubble to children.     
+
+- __fontOpacity:__    
+Opacity of the text.   
+It does not bubble to children.     
+
+- __backgroundColor:__    
+Color of the background.   
+It does not bubble to children.     
+
+- __backgroundOpacity:__    
+Opacity of the background.   
+It does not bubble to children.     
+
+- __backgroundTexture:__    
+[THREE.Texture](https://threejs.org/docs/#api/en/textures/Texture) to be used for this background.
+It does not bubble to children.     
 
 - __offset:__    
-Distance on the Z direction between this component and its parent.   
-
-- __backgroundMaterial:__    
-Material to be used for the background panel.   
+Distance on the Z direction between this component and its parent.    
 
 The attributes bellow will trigger no update at all.
 
