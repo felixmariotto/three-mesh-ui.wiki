@@ -137,7 +137,7 @@ Opacity of the background.
 It does not bubble to children.     
 
 - __backgroundTexture:__    
-[THREE.Texture](https://threejs.org/docs/#api/en/textures/Texture) to be used for this background.
+[THREE.Texture](https://threejs.org/docs/#api/en/textures/Texture) to be used for this background.   
 It does not bubble to children.     
 
 - __offset:__    
