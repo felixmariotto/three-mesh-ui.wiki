@@ -4,8 +4,6 @@
 
 [API documentation](https://github.com/felixmariotto/three-mesh-ui/wiki/API-documentation)
 
-[Choosing the right Text type](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type)
-
 [Live examples](https://three-mesh-ui.herokuapp.com/#basic_setup)
 
 [Roadmap & Contributions](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap)
