@@ -1,3 +1,9 @@
+# Updating things : 
+
+In order for the components to update in a new state after you created them, updated them or added them to parents, you must call `ThreeMeshUI.update()`.   
+
+This is typically placed in the render loop, since it has no effect when there is nothing to update;
+
 # three-mesh-ui components : 
 
 ### Text:    
