@@ -95,15 +95,9 @@ const loader = new THREE.TextureLoader();
 
 - Load an image, then create a new material and pass it to a Block as `backgroundMaterial` attribute :
 ```javascript
-loader.load('./assets/spiny_bush_viper.jpg', (texture)=> {
+loader.load( './assets/spiny_bush_viper.jpg', (texture)=> {
 
-	const material = new THREE.MeshBasicMaterial({
-		map: texture
-	});
-
-	imageBlock.set({
-		backgroundMaterial: material
-	});
+	imageBlock.set({ backgroundTexture: texture });
 
 });
 ```
