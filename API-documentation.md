@@ -129,3 +129,8 @@ Distance on the Z direction between this component and its parent.
 
 - __backgroundMaterial:__    
 Material to be used for the background panel.   
+
+The attributes bellow will trigger no update at all.
+
+- __hiddenOverflow:__   
+Similar to CSS `overflow: 'hidden'`, it crops the parts of children that are out of its inner limit (width - padding).
