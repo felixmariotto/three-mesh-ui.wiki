@@ -6,6 +6,9 @@ Inline component, it cannot be added directly to the scene. You must add it to a
 ### Block:   
 The basic building block of the library, it can be added directly to the `THREE.Scene`, and you can set its `position`, `rotation` and `scal`e like any other `THREE.Object3D`. It behaves like a [flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox) by default, so you can add more `Block` inside a `Block`, and set their layout with `contentDirection`, `alignContent` and `justifyContent`, similarly to how you would do in CSS.
 
+### InlineBlock: 
+It's like a `Block`, but you can add it in a `Block` with some text, and it will position itself inline with the text, like a letter. It can be used for images and emojis for instance.
+
 ### Keyboard:   
 High-level component, it is constituted of `Blocks` and `Texts` components to provide a keyboard. To interact with the keys, you will want to use the `setupState` and `setState` methods of the keys. The `Keyboard` component has two special properties, `panels` and `keys`, assigned with arrays filled with the keyboard's inner `Blocks`.
 
