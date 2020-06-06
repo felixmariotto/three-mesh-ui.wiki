@@ -31,3 +31,7 @@ Responsible for positioning inline components children of a component. It only w
 `width` and `height` obviously contain the dimension of the element to position.   
 `anchor` is the distance between the lowest point of the element to position, and the line in which it's positioned. Principally responsible for offsetting letter like "p" or "q".   
 `lineBreak` is either `null` or `'possible'` or `'mandatory'`, it indicates how much a line break is desirable on this element.
+
+### [MaterialManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/MaterialManager.js)
+
+Responsible for assigning and updating materials to its component. Materials are created once, then their parameters ([shader uniforms](https://threejs.org/docs/#api/en/materials/ShaderMaterial.uniforms)) are updated when necessary. [Material clipping planes](https://threejs.org/docs/#api/en/materials/Material.clippingPlanes) are updated every frame for each component, in order to dynamically hide every part of this component which is overflowing out of ancestor components with hiddenOverflow === true.
