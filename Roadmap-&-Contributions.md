@@ -1,5 +1,10 @@
-I very much need help for this project, do send me pull requests if you added an interesting feature.   
-You can also look at the roadmap bellow, and post an issue to know how you can help with one of the items of this list.    
+## If you wish to take part in the development, reading this will help : 
+
+three-mesh-ui is open for contributions and collaborations, and happy to welcome you in.
+
+To better understand the inner working of this library, you can read this [article about three-mesh-ui organisation in Plain English](https://github.com/felixmariotto/three-mesh-ui/wiki/App-organisation-in-Plain-English). It will save you some time roaming across the library files looking for clues.
+
+A few words about the library purpose : it is designed to be easy to add in existing three.js projects, and must provide only and strictly user interfaces. Three-mesh-ui makes no assumptions as to how the THREE.Object3Ds it creates will be interacted with. All the code used for interacting with user interfaces in the [live demos](https://three-mesh-ui.herokuapp.com/#keyboard) is situated in the [examples directory](https://github.com/felixmariotto/three-mesh-ui/tree/master/examples) of this app, just to provide examples of interactions.
 
 ## What comes next : 
 
