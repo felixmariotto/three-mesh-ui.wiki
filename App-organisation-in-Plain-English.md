@@ -41,3 +41,20 @@ Responsible for assigning and updating materials to its component. Materials are
 Only used in the composition of [Text](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Text.js), its methods are called by Text for :   
 - Determining the size of a given glyph
 - Creating individual [MSDFGlyph](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/content/MSDFGlyph.js) and merging them to create a single text [THREE.Mesh](https://threejs.org/docs/#api/en/objects/Mesh)
+
+### [MeshUIComponent](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/MeshUIComponent.js)
+
+Most important behaviour module, it's common to all components in three-mesh-ui. This module is mostly a conductor, a getter-setter whose concern is to add/remove parameters (we should call them attributes) to a component, and register it for the right updates accordingly.
+
+The user should not add properties directly to a component, instead they should call [`set`](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/core/MeshUIComponent.js#L344-L429), whose concern is to determine what type of updates should be called for this component depending on the updated attributes.   
+There is three types of updates : 
+- **parseParams**, which parse input parameters than must be used by parents for a layout update
+- **updateLayout**, which updates things affecting the positioning of children
+- **updateInner**, which updates things that will affect only this component
+
+We will elaborate on updates in the next paragraph.
+
+When the user wants to repeatedly apply a given group of attributes to a component, they could use the `set` method, but the easiest way is to use [`setupState` and `setState`](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/core/MeshUIComponent.js#L435-L463) methods. `setupState` stores predefined groups of attributes as states in the component, then the user can call `setState` with the state name as argument to apply the predefined attributes.
+
+## Components updates
+
