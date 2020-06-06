@@ -27,7 +27,7 @@ Click to access the related Github issue.
 - [Creating example of how to scroll with a VR controller](https://github.com/felixmariotto/three-mesh-ui/issues/24)
 - [Support `justifyContent: 'space-between' and 'space-evenly'`](https://github.com/felixmariotto/three-mesh-ui/issues/25)
 - [Reducing three.js bundling size](https://github.com/felixmariotto/three-mesh-ui/issues/26)
-- Support width/height: 'auto'
+- [Support `width/height: 'auto'`](https://github.com/felixmariotto/three-mesh-ui/issues/27)
 
 ### Hard
 
