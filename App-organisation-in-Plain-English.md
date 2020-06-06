@@ -35,3 +35,9 @@ Responsible for positioning inline components children of a component. It only w
 ### [MaterialManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/MaterialManager.js)
 
 Responsible for assigning and updating materials to its component. Materials are created once, then their parameters ([shader uniforms](https://threejs.org/docs/#api/en/materials/ShaderMaterial.uniforms)) are updated when necessary. [Material clipping planes](https://threejs.org/docs/#api/en/materials/Material.clippingPlanes) are updated every frame for each component, in order to dynamically hide every part of this component which is overflowing out of ancestor components with `hiddenOverflow === true`.
+
+### [TextManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js)
+
+Only used in the composition of [Text](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Text.js), its methods are called by Text for :   
+- Determining the size of a given glyph
+- Creating individual [MSDFGlyph](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/content/MSDFGlyph.js) and merging them to create a single text [THREE.Mesh](https://threejs.org/docs/#api/en/objects/Mesh)
