@@ -24,7 +24,7 @@ Click to access the related Github issue.
 
 ### Intermediate
 
-- Creating example of how to scroll with a VR controller
+- [Creating example of how to scroll with a VR controller](https://github.com/felixmariotto/three-mesh-ui/issues/24)
 - Support `justifyContent: 'space-between' and 'space-evenly'`
 - Reducing three.js bundling size
 - Support width/height: 'auto'
