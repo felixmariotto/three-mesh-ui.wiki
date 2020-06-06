@@ -12,7 +12,8 @@ A few rules for contributing :
 
 # Roadmap / Wishlist : 
 
-Ordered by expected difficulty
+Ordered by expected difficulty.   
+Click to access the related Github issue.
 
 ### Easy
 
