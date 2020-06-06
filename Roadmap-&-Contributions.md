@@ -20,7 +20,7 @@ Click to access the related Github issue.
 - [Adding a default font](https://github.com/felixmariotto/three-mesh-ui/issues/20)
 - [Adding more keyboard layouts](https://github.com/felixmariotto/three-mesh-ui/issues/21)
 - [Support kerning](https://github.com/felixmariotto/three-mesh-ui/issues/22)
-- Update Webpack to output a minified bundle
+- [Update Webpack to output a minified bundle](https://github.com/felixmariotto/three-mesh-ui/issues/23)
 
 ### Intermediate
 
