@@ -20,3 +20,7 @@ Components behaviour modules are all placed in [this directory](https://github.c
 ### [BoxComponent](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/BoxComponent.js)
 
 Behaviour of [Block](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Block.js) and [InlineBlock](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/InlineBlock.js), it is used for retrieving this component size (acccording to children dimension if undefined), and positioning children components inside itself. A BoxComponent (component with BoxComponent behaviour) is not responsible for positioning itself inside its parent, its parent is the only responsible for this.
+
+### [InlineComponent](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/InlineComponent.js)
+
+At the moment it does not add any behaviour to a component, but a `isInline = true` parameter, so that parents can know how to position this component.
