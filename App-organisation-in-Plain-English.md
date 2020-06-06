@@ -27,3 +27,4 @@ At the moment it does not add any behaviour to a component, but an `isInline = t
 
 ### [InlineManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/InlineManager.js)
 
+Responsible for positioning inline components children of a component. It only works if its children have a `component.inlines` property. This property is set by the children themselves, it's an array containing objects with at least these properties : `height`, `width`, `anchor` and `lineBreak`.
