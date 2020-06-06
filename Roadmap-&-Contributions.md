@@ -32,4 +32,4 @@ Click to access the related Github issue.
 ### Hard
 
 - [Add support for more text types](https://github.com/felixmariotto/three-mesh-ui/issues/28)
-- Support text background (for text selection)
+- [Support text background (for text selection)](https://github.com/felixmariotto/three-mesh-ui/issues/29)
