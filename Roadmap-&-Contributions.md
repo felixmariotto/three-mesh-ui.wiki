@@ -12,23 +12,23 @@ A few rules for contributing :
 
 # Roadmap / Wishlist : 
 
-Class according to expected difficulty
+Ordered by expected difficulty
 
+### Easy
 
+- Adding a default font
+- Adding more keyboard layouts
+- Support kerning
+- Update Webpack to output a minified bundle
 
-### Big features :
+### Intermediate
 
-- Scrolling in-Block
-- InstancedText (a more performing Text component to quickly update inner text, with some drawbacks)
-- justifyContent: 'space-between' and 'space-evenly'
+- Creating example of how to scroll with a VR controller
+- Support `justifyContent: 'space-between' and 'space-evenly'`
+- Reducing three.js bundling size
+- Support width/height: 'auto'
 
-### Nice addons :
+### Hard
 
-- Garnished fonts directory
-- Text selection - copy to clipboard
-- Width/height : auto
-- More keyboard layouts
-
-### Bug Fixes : 
-
-- Font scale don't match across different Text classes, it should match CSS size
+- Add support for more text types
+- Support text background (for text selection)
