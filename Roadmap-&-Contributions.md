@@ -17,7 +17,7 @@ Click to access the related Github issue.
 
 ### Easy
 
-- Adding a default font
+- [Adding a default font](https://github.com/felixmariotto/three-mesh-ui/issues/20)
 - Adding more keyboard layouts
 - Support kerning
 - Update Webpack to output a minified bundle
