@@ -1,12 +1,12 @@
 In this article we will see how three-mesh-ui works internally. It will be explained in Plain English, with however the assumption that you have at least a basic understanding of how [three.js](https://github.com/mrdoob/three.js) works and how to use it.
 
-## three-mesh-ui purpose
+# three-mesh-ui purpose
 
 three-mesh-ui primary purpose is to provide an easy way to add user interfaces for virtual reality experiences built with three.js. It is designed to be integrated easily in an existing three.js project, as opposed to a framework like React360 or aFrame.
 
 It doesn't make any assumption as to how the user interfaces can be interacted. That is, it is designed to produce [THREE.Object3Ds](https://threejs.org/docs/#api/en/core/Object3D), and from there the user can decide how to interact with this in a normal three.js workflow ( it can be tested for intersection with [THREE.Raycaster](https://threejs.org/docs/#api/en/core/Raycaster) ). This way, the user is free to integrate three-mesh-ui components in any kind of experience, involving any kind of controls (even VR hands controls).
 
-## How a component is built
+# How a component is built
 
 A three-mesh-ui component is an object inheriting from [THREE.Object3Ds](https://threejs.org/docs/#api/en/core/Object3D). So far there is 4 of them : [Block](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Block.js), [InlineBlock](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/InlineBlock.js), [Text](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Text.js) and [Keyboard](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Keyboard.js).
 Keyboard is different because it is the only component that is composed with other components. Therefore, it could be deemed a high-level component.
@@ -15,7 +15,7 @@ If you look at the code of these components, you will see that they are composed
 
 Every component has at at least three methods as its own properties : parseParams, updateLayout, and innerLayout. We talk about this more in length in the _Components updates_ paragraph.
 
-## Components behaviour modules
+# Components behaviour modules
 
 Components behaviour modules are all placed in [this directory](https://github.com/felixmariotto/three-mesh-ui/tree/master/src/components/core).
 
@@ -58,7 +58,7 @@ We will elaborate on updates in the next paragraph.
 
 When the user wants to repeatedly apply a given group of attributes to a component, they could use the `set` method, but the easiest way is to use [`setupState` and `setState`](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/core/MeshUIComponent.js#L435-L463) methods. `setupState` stores predefined groups of attributes as states in the component, then the user can call `setState` with the state name as argument to apply the predefined attributes.
 
-## Components updates
+# Components updates
 
 We want to avoid useless duplicated update calls when the user adds/updates a lot of components at one go, which may lead to a huge drop in performance depending on how much components the user interface contains. Therefore, updates are not called immediately when the user calls `set` or `setState`. Instead, they are [requested](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/core/MeshUIComponent.js#L313) to [UpdateManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/UpdateManager.js).   
 
