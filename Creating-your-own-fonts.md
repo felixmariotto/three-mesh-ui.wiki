@@ -1,6 +1,6 @@
 Fonts used by three-mesh-ui are MSDF fonts.   
 
-It comes in two files : 
+It comes with two files : 
 - one JSON, containing all the dimension information about the font
 - one PNG image, containing a picture of each glyph, that will be used for textures and postprocessed
 
