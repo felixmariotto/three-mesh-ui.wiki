@@ -13,6 +13,8 @@ Keyboard is different because it is the only component that is composed with oth
 
 If you look at the code of these components, you will see that they are composed of several modules. For instance, [this file](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Block.js) is the main module of the Block component. [Here](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/Block.js#L24-L30), it [composes](https://en.wikipedia.org/wiki/Composition_over_inheritance) the component with the several modules that are needed for its behaviour, over a THREE.Object3D instance. We will study these behaviour modules in the next chapter.
 
+Every component has at at least three methods as its own properties : parseParams, updateLayout, and innerLayout. We talk about this more in length in the _Components updates_ paragraph.
+
 ## Components behaviour modules
 
 Components behaviour modules are all placed in [this directory](https://github.com/felixmariotto/three-mesh-ui/tree/master/src/components/core).
