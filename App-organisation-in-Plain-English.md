@@ -27,4 +27,7 @@ At the moment it does not add any behaviour to a component, but an `isInline = t
 
 ### [InlineManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/InlineManager.js)
 
-Responsible for positioning inline components children of a component. It only works if its children have a `component.inlines` property. This property is set by the children themselves, it's an array containing objects with at least these properties : `height`, `width`, `anchor` and `lineBreak`.
+Responsible for positioning inline components children of a component. It only works if its children have a `component.inlines` property. This property is set by the children themselves in their `parseParams` function, it's an array containing objects with at least these properties : `height`, `width`, `anchor` and `lineBreak`.   
+`width` and `height` obviously contain the dimension of the element to position.   
+`anchor` is the distance between the lowest point of the element to position, and the line in which it's positioned. Principally responsible for offsetting letter like "p" or "q".   
+`lineBreak` is either `null` or `'possible'` or `'mandatory'`, it indicates how much a line break is desirable on this element.
