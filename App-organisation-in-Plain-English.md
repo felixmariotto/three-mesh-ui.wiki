@@ -6,9 +6,9 @@ three-mesh-ui primary purpose is to offer a simple way to add user interfaces fo
 
 It doesn't make any assumption as to how the user interfaces can be interacted. That is, it is designed to produce [THREE.Object3Ds](https://threejs.org/docs/#api/en/core/Object3D), and from there the user can decide how to interact with this in a normal three.js workflow ( it can be tested for intersection with [THREE.Raycaster](https://threejs.org/docs/#api/en/core/Raycaster) ). This way, the user is free to integrate three-mesh-ui components in any kind of experience, involving any kind of controls (even VR hands controls).
 
-## components
+## How a component is built
 
 A three-mesh-ui component is an object inheriting from [THREE.Object3Ds](https://threejs.org/docs/#api/en/core/Object3D). So far there is 4 of them : [Block](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Block.js), [InlineBlock](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/InlineBlock.js), [Text](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Text.js) and [Keyboard](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Keyboard.js).
 Keyboard is a little bit special, we will see why later on.
 
-gre
+If you look at the code of these components, you will see that they are composed of several modules. For instance, [this file](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Block.js) is the main module of the Block component. [Here](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/Block.js#L24-L30), it [composes](https://en.wikipedia.org/wiki/Composition_over_inheritance) the component with the several modules that are needed for its behaviour, over a THREE.Object3D instance.
