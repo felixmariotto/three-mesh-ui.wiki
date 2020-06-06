@@ -1,0 +1,14 @@
+In this article we will see how three-mesh-ui works internally. It will be explained in Plain English, with however the assumption that you have at least a basic understanding of how [three.js](https://github.com/mrdoob/three.js) works and how to use it.
+
+## three-mesh-ui purpose
+
+three-mesh-ui primary purpose is to offer a simple way to add user interfaces for virtual reality experiences built with three.js. It is designed to be integrated easily in an existing three.js project, as opposed to a framework like React360 or aFrame.
+
+It doesn't make any assumption as to how the user interfaces can be interacted. That is, it is designed to produce [THREE.Object3Ds](https://threejs.org/docs/#api/en/core/Object3D), and from there the user can decide how to interact with this in a normal three.js workflow ( it can be tested for intersection with [THREE.Raycaster](https://threejs.org/docs/#api/en/core/Raycaster) ). This way, the user is free to integrate three-mesh-ui components in any kind of experience, involving any kind of controls (even VR hands controls).
+
+## components
+
+A three-mesh-ui component is an object inheriting from [THREE.Object3Ds](https://threejs.org/docs/#api/en/core/Object3D). So far there is 4 of them : [Block](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Block.js), [InlineBlock](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/InlineBlock.js), [Text](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Text.js) and [Keyboard](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/Keyboard.js).
+Keyboard is a little bit special, we will see why later on.
+
+gre
