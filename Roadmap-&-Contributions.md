@@ -17,13 +17,13 @@ Click to access the related Github issue.
 
 ### Easy
 
-- [Adding a default font](https://github.com/felixmariotto/three-mesh-ui/issues/20)
 - [Adding more keyboard layouts](https://github.com/felixmariotto/three-mesh-ui/issues/21)
 - [Support kerning](https://github.com/felixmariotto/three-mesh-ui/issues/22)
 - [Update Webpack to output a minified bundle](https://github.com/felixmariotto/three-mesh-ui/issues/23)
 
 ### Intermediate
 
+- [Adding a default font](https://github.com/felixmariotto/three-mesh-ui/issues/20)
 - [Creating example of how to scroll with a VR controller](https://github.com/felixmariotto/three-mesh-ui/issues/24)
 - [Support `justifyContent: 'space-between' and 'space-evenly'`](https://github.com/felixmariotto/three-mesh-ui/issues/25)
 - [Reducing three.js bundling size](https://github.com/felixmariotto/three-mesh-ui/issues/26)
