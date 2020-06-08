@@ -116,7 +116,7 @@ container.set({
 ```
 Note that when a Block does not have any font assigned, it look at the parent's font, that's why we are assigning this font to the `container` Block.    
 
-[Learn more about text types and how to create your own fonts.](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type)
+[Learn more about font files and how to create your own fonts.](https://github.com/felixmariotto/three-mesh-ui/wiki/Creating-your-own-fonts)
 
 - Add a Text component with some content : 
 ```javascript
