@@ -132,7 +132,7 @@ textBlock.add( text );
 - Set the font material and size : 
 ```javascript
 text.set({
-	fontMaterial: new THREE.MeshBasicMaterial({ color: 0xd2ffbd }),
+	fontColor: new THREE.Color( 0xd2ffbd ),
 	fontSize: 0.04
 });
 ```
