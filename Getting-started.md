@@ -50,7 +50,7 @@ ThreeMeshUI.update();
 
 - Create a `Block`, position it, rotate it, then add it to the `THREE.Scene` : 
 ```javascript
-const container = ThreeMeshUI.Block({
+const container = new ThreeMeshUI.Block({
 	height: 1.5,
 	width: 1
 });
@@ -67,13 +67,13 @@ This is what you should see :
 
 - Create two new blocks, that will contain a picture and some text : 
 ```javascript
-const imageBlock = ThreeMeshUI.Block({
+const imageBlock = new ThreeMeshUI.Block({
 	height: 1,
 	width: 1,
 	offset: 0.1 // distance separating the inner block from its parent
 });
 
-const textBlock = ThreeMeshUI.Block({
+const textBlock = new ThreeMeshUI.Block({
 	height: 0.4,
 	width: 0.8,
 	margin: 0.05, // like in CSS, horizontal and vertical distance from neighbour
