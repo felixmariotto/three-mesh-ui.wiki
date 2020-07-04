@@ -19,3 +19,10 @@ case 'my-text-type' :
 ```
 
 This function is supposed to return a THREE.Mesh of the whole text (all glyphs merged in one mesh).
+
+In TextManager.getGlyphDimensions, add a case with the name of your text type, and link to a getGlyphDimensions function in your custom text module : 
+
+```javascript
+case 'my-text-type' :
+	return MyTextModule.getGlyphDimensions( options )
+```
