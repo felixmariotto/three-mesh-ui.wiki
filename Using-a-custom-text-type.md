@@ -8,3 +8,14 @@ const container = new ThreeMeshUI.Block({
 	fontTexture: YourImageUrl // if any
 });
 ```
+
+You must update update the [TextManager module](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js).
+
+In [this switch statement](https://github.com/felixmariotto/three-mesh-ui/blob/d8f3d0604003ac1d9cf0d0dfb6cd653d892543f1/src/components/core/TextManager.js#L25-L34), add a case with the name of your text type, and link to a buildText function in your custom text module : 
+
+```javascript
+case 'my-text-type' :
+	return MyTextModule.buildText.call( this )
+```
+
+This function is supposed to return a THREE.Mesh of the whole text (all glyphs merged in one mesh).
