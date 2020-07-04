@@ -52,7 +52,7 @@ This function is supposed to return a THREE.Mesh of the whole text (all glyphs m
 
 In order to build the text mesh, you want to use the information contained in the Text component (`this`) `inlines` parameter.  
 
-this.inlines is an array containing one instance of this object for each glyph:
+`this.inlines` is an array containing one instance of this object for each glyph:
 
 **glyph :** _string : single glyph whose dimensions must be computed_  
 **width :** _float : width of the glyph in world unit_  
@@ -61,5 +61,6 @@ this.inlines is an array containing one instance of this object for each glyph:
 **offsetY :** _float : vertical offset of the glyph in world unit (if it's a "p" for instance)_  
 **anchor :** _float : additional vertical offset of the glyph in world unit related to the glyph type (if it's a "p" for instance)_  
 
+Unlikely to be useful for your purpose but still contained in the `inline` object :   
 **fontSize :** _float : font size required by the user (default is 0.05)_  
-**lineBreak :** _string: null, "possible" or "mandatory", whether this glyph is line-break-friendly
+**lineBreak :** _string : null, "possible" or "mandatory", whether this glyph is line-break-friendly_
