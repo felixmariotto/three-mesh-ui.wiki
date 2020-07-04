@@ -36,7 +36,7 @@ The `options` parameter passed in this function has these parameters :
 
 It must return an object with these parameters : 
 
-**width :** _float : width of the glyph in world unit_
-**height :** _float : height of the glyph in world unit_
-**anchor :** _float : vertical offset of the glyph in world unit_
+**width :** _float : width of the glyph in world unit_  
+**height :** _float : height of the glyph in world unit_  
+**anchor :** _float : vertical offset of the glyph in world unit_  
  
