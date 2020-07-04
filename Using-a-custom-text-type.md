@@ -1,1 +1,1 @@
-blabla
+If you don't want to use the default Text type `MSDF` in a component, you must provide a `textType` attribute to this component or one of its ancestors.
