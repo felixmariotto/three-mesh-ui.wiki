@@ -18,7 +18,7 @@ const container = new ThreeMeshUI.Block({
 
 ### 2 - Provide individual glyph dimension
 
-In [TextManager.getGlyphDimensions](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js#L63-L77), add a case with the name of your text type, and link to a getGlyphDimensions function in your custom text module : 
+In [TextManager.getGlyphDimensions](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js#L63-L77), add a case with the name of your text type, and link to a `getGlyphDimensions` function in your custom text module : 
 
 ```javascript
 case 'my-text-type' :
@@ -41,7 +41,7 @@ It must return an object with these parameters :
 
 ### 3 - Provide Text mesh creation
 
-In [TextManager.createText](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js#L23-L57), add a case with the name of your text type, and link to a buildText function in your custom text module : 
+In [TextManager.createText](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js#L23-L57), add a case with the name of your text type, and link to a `buildText` function in your custom text module : 
 
 ```javascript
 case 'my-text-type' :
