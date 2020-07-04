@@ -1,4 +1,4 @@
-### To use a custom font, read [this article](https://github.com/felixmariotto/three-mesh-ui/wiki/Creating-your-own-fonts) instead !
+### ⚠️ To use a custom font, read [this article](https://github.com/felixmariotto/three-mesh-ui/wiki/Creating-your-own-fonts) instead ! ⚠️
 
 ## You don't want to use three-mesh-ui default Text component ?
 
