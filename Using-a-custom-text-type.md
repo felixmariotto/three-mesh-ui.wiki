@@ -1,7 +1,11 @@
 ## You don't want to use three-mesh-ui default Text component ?
 
 Although three-mesh-ui only supports one Text component, its architecture makes it easy to stick in your own custom Text component.   
-This process is explained bellow, step by step : 
+
+All logic contained in the [`/components` directory](https://github.com/felixmariotto/three-mesh-ui/tree/master/src/components) is Text type agnostic.  
+Logic related to the default Text type (MSDF text), is contained in the [`/content` folder](https://github.com/felixmariotto/three-mesh-ui/tree/master/src/content), in [MSDFGlyph.js](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/content/MSDFGlyph.js) and [MSDFText.js](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/content/MSDFText.js)
+
+The process to use your custom Text component is explained bellow, step by step : 
 
 ### 1 - Provide your font file
 
