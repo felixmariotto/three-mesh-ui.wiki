@@ -26,3 +26,17 @@ In TextManager.getGlyphDimensions, add a case with the name of your text type, a
 case 'my-text-type' :
 	return MyTextModule.getGlyphDimensions( options )
 ```
+
+The `options` parameter passed in this function has these parameters :   
+
+**font :** _object : your font parsed JSON_  
+**fontSize :** _float : font size required by the user (default is 0.05)_  
+**glyph :** _string : single glyph whose dimensions must be computed_  
+**textType :** _string : textType attribute content_  
+
+It must return an object with these parameters : 
+
+**width :** _float : width of the glyph in world unit_
+**height :** _float : height of the glyph in world unit_
+**anchor :** _float : vertical offset of the glyph in world unit_
+ 
