@@ -54,11 +54,12 @@ In order to build the text mesh, you want to use the information contained in th
 
 this.inlines is an array containing one instance of this object for each glyph:
 
-anchor: 0.007272727272727273
-fontSize: 0.08
-glyph: "c"
-height: 0.049090909090909095
-lineBreak: null
-offsetX: -0.3972727272727272
-offsetY: -0.12784090909090912
-width: 0.04
+**glyph :** _string : single glyph whose dimensions must be computed_  
+**width :** _float : width of the glyph in world unit_  
+**height :** _float : height of the glyph in world unit_  
+**offsetX :** _float : horizontal offset of the glyph in world unit (if it's a "p" for instance)_  
+**offsetY :** _float : vertical offset of the glyph in world unit (if it's a "p" for instance)_  
+**anchor :** _float : additional vertical offset of the glyph in world unit related to the glyph type (if it's a "p" for instance)_  
+
+**fontSize :** _float : font size required by the user (default is 0.05)_  
+**lineBreak :** _string: null, "possible" or "mandatory", whether this glyph is line-break-friendly
