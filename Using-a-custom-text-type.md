@@ -5,7 +5,7 @@ This process is explained bellow, step by step :
 
 ### 1 - Provide your font file
 
-You must provide a `textType` attribute to this component or one of its ancestors, containing the name of your custom text type.   
+You must provide a `textType` attribute to your Text component or one of its ancestors, containing the name of your custom text type.   
 Your font file must be a JSON file, that you must hand the standard way to the three-mesh-ui components :  
 
 ```javascript
