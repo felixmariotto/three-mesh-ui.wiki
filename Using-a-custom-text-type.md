@@ -41,9 +41,7 @@ It must return an object with these parameters :
 
 ### 3 - Provide Text mesh creation
 
-You must update update the [TextManager module](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js).
-
-In TextManager.createText, add a case with the name of your text type, and link to a buildText function in your custom text module : 
+In [TextManager.createText](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/TextManager.js#L23-L57), add a case with the name of your text type, and link to a buildText function in your custom text module : 
 
 ```javascript
 case 'my-text-type' :
@@ -52,3 +50,15 @@ case 'my-text-type' :
 
 This function is supposed to return a THREE.Mesh of the whole text (all glyphs merged in one mesh).
 
+In order to build the text mesh, you want to use the information contained in the Text component (`this`) `inlines` parameter.  
+
+this.inlines is an array containing one instance of this object for each glyph:
+
+anchor: 0.007272727272727273
+fontSize: 0.08
+glyph: "c"
+height: 0.049090909090909095
+lineBreak: null
+offsetX: -0.3972727272727272
+offsetY: -0.12784090909090912
+width: 0.04
