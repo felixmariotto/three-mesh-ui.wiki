@@ -63,8 +63,8 @@ In order to build the text mesh, you want to use the information contained in th
 **glyph :** _string : single glyph whose dimensions must be computed_  
 **width :** _float : width of the glyph in world unit_  
 **height :** _float : height of the glyph in world unit_  
-**offsetX :** _float : horizontal offset of the glyph in world unit (if it's a "p" for instance)_  
-**offsetY :** _float : vertical offset of the glyph in world unit (if it's a "p" for instance)_  
+**offsetX :** _float : horizontal offset of the glyph in world unit_  
+**offsetY :** _float : vertical offset of the glyph in world unit_  
 **anchor :** _float : additional vertical offset of the glyph in world unit related to the glyph type (if it's a "p" for instance)_  
 
 Unlikely to be useful for your purpose but still contained in the `inline` object :   
