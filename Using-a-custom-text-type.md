@@ -42,7 +42,7 @@ It must return an object with these parameters :
 
 **width :** _float : width of the glyph in world unit_  
 **height :** _float : height of the glyph in world unit_  
-**anchor :** _float : vertical offset of the glyph in world unit_  
+**anchor :** _float : vertical offset of the glyph in world unit (if it's a "p" for instance)_  
  
 
 ### 3 - Provide Text mesh creation
