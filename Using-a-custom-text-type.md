@@ -69,4 +69,4 @@ In order to build the text mesh, you want to use the information contained in th
 
 Unlikely to be useful for your purpose but still contained in the `inline` object :   
 **fontSize :** _float : font size required by the user (default is 0.05)_  
-**lineBreak :** _string : null, "possible" or "mandatory", whether this glyph is line-break-friendly_
+**lineBreak :** _null, "possible" or "mandatory", whether this glyph is line-break-friendly_
