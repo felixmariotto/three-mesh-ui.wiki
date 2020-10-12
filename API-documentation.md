@@ -118,7 +118,7 @@ More about this [here](https://three-mesh-ui.herokuapp.com/#background_size).
 
 
 The attributes bellow will only trigger a paint update, which is faster than a layout update.   
-If you want to animate your layouts at 60FPS, you should stick to these attributes for updates.
+If you want to animate your layouts at 60FPS, you should stick to updating these attributes.
 
 - __fontColor:__    
 Color of the text.   
