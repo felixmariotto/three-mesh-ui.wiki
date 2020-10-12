@@ -24,7 +24,7 @@ Internally, all components, whether `Text`, `Block` or `Keyboard` have something
 MeshUIComponent is the core of this library, here we will look more closely into its methods (accessible from any component).
 
 ### `MeshUIComponent.update( updateParsing,  updateLayout, updateInner )`   
-Schedule an update for this component. It will only happen when you call `ThreeMeshUpdate.update()`.   
+Schedule an update for this component. It will only happen when you call `ThreeMeshUI.update()`.   
 The three parameters are booleans, and correspond to the type of update that you want to schedule.   
 Usage of `update` is advanced and not necessary for a basic usage of three-mesh-ui, since it is called internally by `set`.
 
