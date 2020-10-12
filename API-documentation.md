@@ -28,9 +28,6 @@ Schedule an update for this component. It will only happen when you call `ThreeM
 The three parameters are booleans, and correspond to the type of update that you want to schedule.   
 Usage of `update` is advanced and not necessary for a basic usage of three-mesh-ui, since it is called internally by `set`.
 
-### `MeshUIComponent.set( options )`   
-Set the component's attributes, then call updates according to the type of attributes you set. It takes an object, with `key: value` corresponding to the possible attributes and their possible values. More about this bellow.
-
 ### `MeshUIComponent.setupState( options )`    
 Creates a `state` with parameters, that is recorded internally and that you will later be able to set at runtime with `setState`. It takes an object with the following parameters :   
 - _state (string)_ : name of the new state
@@ -39,6 +36,9 @@ Creates a `state` with parameters, that is recorded internally and that you will
 
 ### `MeshUIComponent.setState( state )`    
 Set a saved state as this component's current state, and update its attributes with the attributes you passed in `setupState`. When you call `setState`, it calls the callback you passed in `setupState`.
+
+### `MeshUIComponent.set( options )`   
+Set the component's attributes, then call updates according to the type of attributes you set. It takes an object, with `key: value` corresponding to the possible attributes and their possible values. More about this bellow.
 
 # Attributes
 
