@@ -1,19 +1,19 @@
 # Updating things : 
 
-In order for the components to update in a new state after you created them, updated them or added them to parents, you must call `ThreeMeshUI.update()`.   
+In order for the components to display a new state after you create, update, or add them to parents, you must call `ThreeMeshUI.update()`.   
 
-This is typically placed in the render loop, since it has no effect when there is nothing to update;
+This is typically placed in the render loop.
 
 # three-mesh-ui components : 
 
 ### Text:    
-Inline component, it cannot be added directly to the scene. You must add it to a `Block` instance, because it is the parent Block that define its `position`. A `Text` instance look for the `textType` attribute in itself or its ancestors, and render a type of text accordingly. The different types of `Text` behave very differently, so for the sake of performance, you should [read more about this.](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type)
+Inline component, it cannot be added directly to the scene. You must add it to a `Block` instance, because it is the parent Block that define its `position`.
 
 ### Block:   
-The basic building block of the library, it can be added directly to the `THREE.Scene`, and you can set its `position`, `rotation` and `scal`e like any other `THREE.Object3D`. It behaves like a [flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox) by default, so you can add more `Block` inside a `Block`, and set their layout with `contentDirection`, `alignContent` and `justifyContent`, similarly to how you would do in CSS.
+The basic building block of the library, it can be added directly to the `THREE.Scene`, and you can set its `position`, `rotation` and `scale` like any other `THREE.Object3D`. It behaves like a [flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox) by default, so you can add more `Block` inside a `Block`, and set their layout with `contentDirection`, `alignContent` and `justifyContent`, similarly to how you would use `flex-direction`, `align-items`, and `justify-content` in CSS.
 
 ### InlineBlock: 
-It's like a `Block`, but you can add it in a `Block` with some text, and it will position itself inline with the text, like a letter. It can be used for images and emojis for instance.
+It's like a `Block`, but you can add it in a `Block` along with some text, and it will position itself inline with the text, like a letter. It can be used for icons and emojis for instance.
 
 ### Keyboard:   
 High-level component, it is constituted of `Blocks` and `Texts` components to provide a keyboard. To interact with the keys, you will want to use the `setupState` and `setState` methods of the keys. The `Keyboard` component has two special properties, `panels` and `keys`, assigned with arrays filled with the keyboard's inner `Blocks`.
@@ -24,9 +24,9 @@ Internally, all components, whether `Text`, `Block` or `Keyboard` have something
 MeshUIComponent is the core of this library, here we will look more closely into its methods (accessible from any component).
 
 ### `MeshUIComponent.update( updateParsing,  updateLayout, updateInner )`   
-Schedule an update for this component. It will only happen when you call `ThreeMeshUI.update()`.   
+Schedule an update for this component, which will only happen when you call `ThreeMeshUI.update()`.   
 The three parameters are booleans, and correspond to the type of update that you want to schedule.   
-Usage of `update` is advanced and not necessary for a basic usage of three-mesh-ui, since it is called internally by `set`.
+Usage of `update` is advanced and not necessary for a basic usage of three-mesh-ui, since it is called internally by `MeshUIComponent.set`.
 
 ### `MeshUIComponent.setupState( options )`    
 Creates a `state` with parameters, that is recorded internally and that you will later be able to set at runtime with `setState`. It takes an object with the following parameters :   
@@ -42,7 +42,7 @@ Set the component's attributes, then call updates according to the type of attri
 
 # Attributes
 
-Attributes are a component's parameters. You should avoid setting them directly (`component.attribute = value`), unless you manually call `component.update` with the right parameters (see above). The easiest way to use this library is to set attributes with `component.set` and `component.setupState` + `component.setState`.
+Attributes are a component's parameters. You should avoid setting them directly (`component.attribute = value`), unless you manually call `component.update` with the right parameters (see above). The easiest way to use this library is to set attributes with `component.set` and/or `component.setupState` + `component.setState`.
 
 ### List of attributes
 
@@ -96,25 +96,14 @@ This attribute does not propagate to children.
 Distance between each lines of inline components inside this component.   
 Not effective on an inline component, it is the parent component that compute the positions of inline components.   
 
-- __textType:__    
-Text type to be displayed.   
-Can be `geometry` or `msdf` (the default)   
-More about this [here](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type)   
-
-- __fontColor:__    
-Font color. Only effective on `msdf` text (so far).   
-
-- __fontOpacity:__    
-Font opacity. Only effective on `msdf` text (so far).   
-
 - __borderRadius:__    
 Radius of the panel rounded edges.   
-Only effective on `Blocks`.   
+Only effective on `Blocks` and `InlineBlocks`.   
 
 - __backgroundSize:__   
 Texture mapping of the panel.   
 Can be `stretch`, `contain` or `cover`.   
-More about this [here](https://three-mesh-ui.herokuapp.com/#background_size).   
+Example [here](https://three-mesh-ui.herokuapp.com/#background_size).   
 
 
 The attributes bellow will only trigger a paint update, which is faster than a layout update.   
