@@ -93,7 +93,7 @@ This is what you should see :
 const loader = new THREE.TextureLoader();
 ```
 
-- Load an image, then create a new material and pass it to a Block as `backgroundMaterial` attribute :
+- Load an image, then pass it to a Block as `backgroundTexture` attribute :
 ```javascript
 loader.load( './assets/spiny_bush_viper.jpg', (texture)=> {
 
@@ -170,5 +170,4 @@ To prepare this app for production, type `npm run build` in your terminal, and s
 It's all it takes to add user interfaces to your VR experiences.   
 The final code of this tutorial is available [here](https://github.com/felixmariotto/three-mesh-ui/blob/master/examples/tutorial_result.js), and a live demo is available [here](https://three-mesh-ui.herokuapp.com/#tutorial_result).    
 
-Now that you grasped the basics, you can learn more advanced technics by [browsing the examples](https://three-mesh-ui.herokuapp.com) and studying their code.
-It is helpful to read [this article](https://github.com/felixmariotto/three-mesh-ui/wiki/Choosing-a-Text-type) to learn more about the different types of texts and their respective benefits.
+Now that you grasped the basics, you can learn more advanced technics by [browsing the examples](https://three-mesh-ui.herokuapp.com) and studying their code. It is helpful to read [this article](https://github.com/felixmariotto/three-mesh-ui/wiki/API-documentation) to learn more about the different attributes you can use to style your user interfaces.
