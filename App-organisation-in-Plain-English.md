@@ -60,7 +60,7 @@ When the user wants to repeatedly apply a given group of attributes to a compone
 
 # Components updates
 
-We want to avoid useless duplicated update calls when the user adds/updates a lot of components in one go, which may lead to a huge drop in performance depending on how much components the user interface contains. Therefore, updates are not called immediately when the user calls `set` or `setState`. Instead, they are [requested](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/core/MeshUIComponent.js#L313) to [UpdateManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/UpdateManager.js).   
+We want to avoid useless duplicated update calls when the user adds/updates a lot of components in one go, which would lead to a huge drop in performance depending on how much components the user interface contains. Therefore, updates are not called immediately when the user calls `set` or `setState`. Instead, they are [requested](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/core/MeshUIComponent.js#L313) to [UpdateManager](https://github.com/felixmariotto/three-mesh-ui/blob/master/src/components/core/UpdateManager.js).   
 
 UpdateManager is not used for composition, it's a single module that knows all the components instantiated, since they are [systematically registered](https://github.com/felixmariotto/three-mesh-ui/blob/2bbd609e7fb54dd0d03960438606f6612fb8c69d/src/components/core/MeshUIComponent.js#L350) to it.
 
