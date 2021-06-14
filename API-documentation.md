@@ -138,4 +138,5 @@ Distance on the Z direction between this component and its parent.
 The attributes bellow will trigger no update at all.
 
 - __hiddenOverflow:__   
-Similar to CSS `overflow: 'hidden'`, it crops the parts of children that are out of its inner limit (width - padding).
+Similar to CSS `overflow: 'hidden'`, it crops the parts of children that are out of its inner limit (width - padding).   
+This feature uses three.js local clipping, so don't forget to enable local clipping with `renderer.localClippingEnabled = true`
