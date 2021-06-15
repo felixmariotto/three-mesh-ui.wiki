@@ -62,9 +62,9 @@ Not effective on Text.
 This attribute does not propagate to children.   
 
 - __fontSize:__
-Font Size of the text content.
-Height in world space.
-Propagate to the children components.
+Font Size of the text content.   
+Height in world space.   
+Propagate to the children components.   
 
 - __padding:__    
 Space between the component border and its content outer border.   
