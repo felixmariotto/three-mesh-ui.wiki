@@ -61,6 +61,11 @@ Value in world units.
 Not effective on Text.   
 This attribute does not propagate to children.   
 
+- __fontSize:__
+Font Size of the text content.
+Height in world space.
+Propagate to the children components.
+
 - __padding:__    
 Space between the component border and its content outer border.   
 Value in world units.   
@@ -114,23 +119,23 @@ If you want to animate your layouts at 60FPS, you should stick to updating these
 
 - __fontColor:__    
 Color of the text.   
-It does not bubble to children.     
+It does not propagate to children.     
 
 - __fontOpacity:__    
 Opacity of the text.   
-It does not bubble to children.     
+It does not propagate to children.     
 
 - __backgroundColor:__    
 Color of the background.   
-It does not bubble to children.     
+It does not propagate to children.     
 
 - __backgroundOpacity:__    
 Opacity of the background.   
-It does not bubble to children.     
+It does not propagate to children.     
 
 - __backgroundTexture:__    
 [THREE.Texture](https://threejs.org/docs/#api/en/textures/Texture) to be used for this background.   
-It does not bubble to children.     
+It does not propagate to children.     
 
 - __offset:__    
 Distance on the Z direction between this component and its parent.    
