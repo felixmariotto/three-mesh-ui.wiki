@@ -104,16 +104,6 @@ This attribute does not propagate to children.
 Distance between each lines of inline components inside this component.   
 Not effective on an inline component, it is the parent component that compute the positions of inline components.   
 
-- __borderRadius:__    
-Radius of the panel rounded edges.   
-Only effective on `Blocks` and `InlineBlocks`.   
-
-- __backgroundSize:__   
-Texture mapping of the panel.   
-Can be `stretch`, `contain` or `cover`.   
-Example [here](https://three-mesh-ui.herokuapp.com/#background_size).   
-
-
 The attributes bellow will only trigger a paint update, which is faster than a layout update.   
 If you want to animate your layouts at 60FPS, you should stick to updating these attributes.
 
@@ -136,6 +126,24 @@ It does not propagate to children.
 - __backgroundTexture:__    
 [THREE.Texture](https://threejs.org/docs/#api/en/textures/Texture) to be used for this background.   
 It does not propagate to children.     
+
+- __backgroundSize:__   
+Texture mapping of the panel.   
+Can be `stretch`, `contain` or `cover`.   
+Example [here](https://three-mesh-ui.herokuapp.com/#background_size).  
+
+- __borderRadius:__    
+Radius of the rounded edges.   
+Only effective on `Blocks` and `InlineBlocks`.   
+
+- __borderWidth:__    
+Width of the border.   
+Only effective on `Blocks` and `InlineBlocks`.   
+
+- __borderColor:__    
+A three.js [Color](https://threejs.org/docs/?q=Color#api/en/math/Color).   
+Color of the border.
+Only effective on `Blocks` and `InlineBlocks`.   
 
 - __offset:__    
 Distance on the Z direction between this component and its parent.    
