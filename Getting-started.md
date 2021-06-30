@@ -2,7 +2,7 @@
 
 ![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/07.jpg)
 
-[**live demo of the above scene**](https://three-mesh-ui.herokuapp.com/#tutorial_result)
+[**live demo of the above scene**](https://felixmariotto.github.io/three-mesh-ui/#tutorial_result)
 
 ## setup
 
@@ -168,6 +168,6 @@ This is what you should see :
 To prepare this app for production, type `npm run build` in your terminal, and serve the content of the `/dist` folder. (for instance in Github Pages)   
 
 It's all it takes to add user interfaces to your VR experiences.   
-The final code of this tutorial is available [here](https://github.com/felixmariotto/three-mesh-ui/blob/master/examples/tutorial_result.js), and a live demo is available [here](https://three-mesh-ui.herokuapp.com/#tutorial_result).    
+The final code of this tutorial is available [here](https://github.com/felixmariotto/three-mesh-ui/blob/master/examples/tutorial_result.js), and a live demo is available [here](https://felixmariotto.github.io/three-mesh-ui/#tutorial_result).    
 
-Now that you grasped the basics, you can learn more advanced technics by [browsing the examples](https://three-mesh-ui.herokuapp.com) and studying their code. It is helpful to read [the API documentation](https://github.com/felixmariotto/three-mesh-ui/wiki/API-documentation) to learn more about the different attributes you can use to style your user interfaces.
+Now that you grasped the basics, you can learn more advanced technics by [browsing the examples](https://felixmariotto.github.io/three-mesh-ui) and studying their code. It is helpful to read [the API documentation](https://github.com/felixmariotto/three-mesh-ui/wiki/API-documentation) to learn more about the different attributes you can use to style your user interfaces.
