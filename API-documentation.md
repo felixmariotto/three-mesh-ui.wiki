@@ -130,7 +130,7 @@ It does not propagate to children.
 - __backgroundSize:__   
 Texture mapping of the panel.   
 Can be `stretch`, `contain` or `cover`.   
-Example [here](https://three-mesh-ui.herokuapp.com/#background_size).  
+Example [here](https://felixmariotto.github.io/three-mesh-ui/#background_size).  
 
 - __borderRadius:__    
 Radius of the rounded edges.   
@@ -152,4 +152,5 @@ The attributes bellow will trigger no update at all.
 
 - __hiddenOverflow:__   
 Similar to CSS `overflow: 'hidden'`, it crops the parts of children that are out of its inner limit (width - padding).   
-This feature uses three.js local clipping, so don't forget to enable local clipping with `renderer.localClippingEnabled = true`
+This feature uses three.js local clipping, so don't forget to enable local clipping with `renderer.localClippingEnabled = true`   
+Example [here](https://felixmariotto.github.io/three-mesh-ui/#hidden_overflow)
