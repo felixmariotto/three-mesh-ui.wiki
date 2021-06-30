@@ -10,6 +10,6 @@
 
 [Using a custom Text component](https://github.com/felixmariotto/three-mesh-ui/wiki/Using-a-custom-text-type)
 
-[Live examples](https://three-mesh-ui.herokuapp.com/#basic_setup)
+[Live examples](https://felixmariotto.github.io/three-mesh-ui)
 
 [Roadmap & Contributions](https://github.com/felixmariotto/three-mesh-ui/wiki/Roadmap-&-Contributions)
