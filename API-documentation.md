@@ -41,7 +41,8 @@ Set a saved state as this component's current state, and update its attributes w
 Set the component's attributes, then call updates according to the type of attributes you set. It takes an object, with `key: value` corresponding to the possible attributes and their possible values. More about this bellow.
 
 ### `MeshUIComponent.onAfterUpdate`   
-Optional callback that get called after any update.
+Optional callback that get called after any update.   
+Example [here](https://felixmariotto.github.io/three-mesh-ui/#onafterupdate)
 
 # Attributes
 
