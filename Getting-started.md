@@ -140,8 +140,10 @@ text.set({
 - Tell the text container where to render the text : 
 ```javascript
 textBlock.set({
-	alignContent: 'right', // could be 'center' or 'left'
-	justifyContent: 'end', // could be 'center' or 'start'
+	// alignContent: 'right', // could be 'center' or 'left'
+        // alignContent has been deprecated, rely on alignItems or textAlign
+        textAlign: 'right',
+	justifyContent: 'end', // could be 'start', 'center', 'end', 'space-between', 'space-around', 'space-evenly'  
 	padding: 0.03
 });
 ```
