@@ -3,7 +3,8 @@
 `npm install three-mesh-ui`
 *:warning: It requires three as peer dependency*
 
-##### ES6 ([codesandbox demo](https://codesandbox.io/s/npm-package-demo-2onzpo))
+##### ES6 
+([codesandbox demo](https://codesandbox.io/s/npm-package-demo-2onzpo))
 
 ```javascript
 import ThreeMeshUI from 'three-mesh-ui'
@@ -14,7 +15,8 @@ import ThreeMeshUI from 'three-mesh-ui'
 const ThreeMeshUI = require('three-mesh-ui');
 ```
 
-#### via HTML &lt;script&gt; tag ([codesandbox demo](https://codesandbox.io/s/module-build-demo-bkmfi8?file=/index.html:281-913))
+#### via HTML &lt;script&gt; tag 
+([codesandbox demo](https://codesandbox.io/s/module-build-demo-bkmfi8?file=/index.html:281-913))
 ```html
  <!-- Defines the import map -->
 <script async src="https://unpkg.com/es-module-shims@1.3.6/dist/es-module-shims.js"></script>
@@ -39,7 +41,8 @@ const ThreeMeshUI = require('three-mesh-ui');
 
 
 ### JS
-#### HTML &lt;script&gt; tag ([codesandbox demo](https://codesandbox.io/s/js-build-demo-061eku))
+#### HTML &lt;script&gt; tag 
+([codesandbox demo](https://codesandbox.io/s/js-build-demo-061eku))
 ```html
 <!-- As three-mesh-ui has a peer dependency on three.js -->
 <!-- Be sure to load three before three-mesh-ui -->
