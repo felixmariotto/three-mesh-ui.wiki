@@ -1,5 +1,5 @@
 ### JSM
-#### With NPM 
+#### via NPM 
 `npm install three-mesh-ui`
 *:warning: It requires three as peer dependency*
 
@@ -14,7 +14,7 @@ import ThreeMeshUI from 'three-mesh-ui'
 const ThreeMeshUI = require('three-mesh-ui');
 ```
 
-##### HTML &lt;script&gt; tag ([codesandbox demo](https://codesandbox.io/s/module-build-demo-bkmfi8?file=/index.html:281-913))
+#### via HTML &lt;script&gt; tag ([codesandbox demo](https://codesandbox.io/s/module-build-demo-bkmfi8?file=/index.html:281-913))
 ```html
  <!-- Defines the import map -->
 <script async src="https://unpkg.com/es-module-shims@1.3.6/dist/es-module-shims.js"></script>
