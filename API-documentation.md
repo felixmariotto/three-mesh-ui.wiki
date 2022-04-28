@@ -143,7 +143,7 @@ Available values are :
 - `'none'` : **default value** _Feature is disabled_
 - `'shrink'` : _Allows the fontSize to be reduced in order to fit its parent layout_  
 - `'grow'` : _Allows the fontSize to be incread in order to fit as much as possible its parent layout_  
-- `'both'` : _Combines `'shrink'` & `'grow'`_
+- `'auto'` : _Combines `'shrink'` & `'grow'`_
 ***
 #### `backgroundColor`    
 Color of the background.   
