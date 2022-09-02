@@ -1,6 +1,3 @@
-## Behaviors
-By extending the _**abstract**_ class `ThreeMeshUI.Behavior`, some pieces of code can be customized, reused or shared accross users & projects.
-
 Some behaviors are already available through **three-mesh-ui/examples:**
 
 - **Helpers**: Behaviors that can help you during development 
