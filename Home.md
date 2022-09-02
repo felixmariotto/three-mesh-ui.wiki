@@ -1,5 +1,16 @@
 # three-mesh-ui wiki
 
+## 7.x.x (still in experimentation phase)
+
+[7.x.x Features](https://github.com/felixmariotto/three-mesh-ui/wiki/7.x.x-Features)    
+[Migration guide](https://github.com/felixmariotto/three-mesh-ui/wiki/6.x.x-to-7.x.x-Migration-Guide-(-users-))    
+
+### Reusing examples pieces
+- [Behaviors](https://github.com/felixmariotto/three-mesh-ui/wiki/Behaviors)
+- [Interactivity](https://github.com/felixmariotto/three-mesh-ui/wiki/Interactivity)
+- Materials
+
+## 6.x.x
 [Getting started](https://github.com/felixmariotto/three-mesh-ui/wiki/Getting-started)
 
 [API documentation](https://github.com/felixmariotto/three-mesh-ui/wiki/API-documentation)
