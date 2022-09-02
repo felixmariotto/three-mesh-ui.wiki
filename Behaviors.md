@@ -1,15 +1,20 @@
-Some behaviors are already available through **three-mesh-ui/examples:**
+### Behavior
+Behaviors are reuseable pieces of code from **`three-mesh-ui/examples`** primarily **aiming development and/or presentation purposes**. 
+
+They are located in `three-mesh-ui/examples` folder, so feel free to use them if they fit your need.
+
+Some behaviors from **three-mesh-ui/examples:**
 
 - **Helpers**: Behaviors that can help you during development 
-    - **BoxLayoutBehavior**: Visually displays margins, borders, paddings and innerSize over a Box element.
-    - **BoxAnchorBehavior**: Visually displays anchors of a Box element.
+    - **`BoxLayoutBehavior`**: Visually displays margins, borders, paddings and innerSize over a Box element.
+    - **`BoxAnchorBehavior`**: Visually displays anchors of a Box element.
 - **Size**: 
-    - **BestFitBehavior**: Automatically adapts the fontSize of a Text element in order to ensure that the rendered text, doesn't overflow its box.
+    - **`BestFitBehavior`**: Automatically adapts the fontSize of a Text element in order to ensure that the rendered text, doesn't overflow its box.
 - **Geometry**:
-    - **BoundsUVBehavior**: Copy and reports UV from another Object3D
+    - **`BoundsUVBehavior`**: Copy and reports UV from another Object3D
 - **Input**: Behaviors that can help for input and interactions
-    - **PhysicalKeyboardFeederBehavior**: Transpose physical keyboard inputs into a Text content property.
-    - **KeyboardSynchronizerBehavior**: Trigger virtual keyboard states from physical keyboard inputs.
+    - **`PhysicalKeyboardFeederBehavior`**: Transpose physical keyboard inputs into a Text content property.
+    - **`KeyboardSynchronizerBehavior`**: Trigger virtual keyboard states from physical keyboard inputs.
 
 
 ### How to use a behavior?
