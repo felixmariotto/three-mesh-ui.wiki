@@ -181,6 +181,11 @@ Only effective on `Block` and `InlineBlock`.
 A three.js [Color](https://threejs.org/docs/?q=Color#api/en/math/Color).   
 Color of the border.
 Only effective on `Blocks` and `InlineBlocks`.
+***
+#### `borderOpacity`
+Number [0,1]     
+Opacity of the border.    
+Only effective on `Blocks` and `InlineBlocks`.
 
 ### `Text` Layout attributes
 
@@ -268,6 +273,7 @@ If you want to animate your layouts at 60FPS, you should stick to updating these
 - borderRadius
 - borderWidth
 - borderColor
+- borderOpacity
 - offset
 
 The attributes bellow will trigger no update at all.
