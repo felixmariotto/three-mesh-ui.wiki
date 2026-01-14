@@ -1,6 +1,7 @@
 ## By the end of this tutorial, you will know how to create this kind of panel in your Three.js projects : 
 
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/07.jpg)
+![07](https://github.com/user-attachments/assets/2313805c-2412-4da2-b2aa-33df747e138d)
+
 
 [**live demo of the above scene**](https://felixmariotto.github.io/three-mesh-ui/#tutorial_result)
 
@@ -25,8 +26,9 @@ By the end of this step, you have a working minimal three.js VR app, that you ca
 
 It is VR-ready, so if you visit this page with a VR headset, you can press the "Enter VR" button and start immersion.
 
+
 You should see this :     
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/01.jpg)
+![01](https://github.com/user-attachments/assets/90bc5ee9-db86-46de-933a-ea1fba7be5a9)
 
 ## install _three-mesh-ui_
 
@@ -61,7 +63,8 @@ scene.add( container );
 ```
 
 This is what you should see :      
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/02.jpg)
+![02](https://github.com/user-attachments/assets/68f828cd-6091-48ab-bb97-e95f47fb209b)
+
 
 ## add sub-blocks
 
@@ -84,7 +87,8 @@ container.add( imageBlock, textBlock );
 ```
 
 This is what you should see :     
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/03.jpg)
+![03](https://github.com/user-attachments/assets/573ad3e8-5b1b-4986-b9ca-09773c96eab5)
+
 
 ## add an image to a block
 
@@ -103,7 +107,8 @@ loader.load( './assets/spiny_bush_viper.jpg', (texture)=> {
 ```
 
 This is what you should see :     
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/04.jpg)
+![04](https://github.com/user-attachments/assets/055fba15-ff4f-4f8f-97f1-e2d205f1139a)
+
 
 ## add text
 
@@ -149,7 +154,8 @@ textBlock.set({
 ```
 
 This is what you should see :     
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/06.jpg)
+![06](https://github.com/user-attachments/assets/1d7d0ac4-599c-4813-b565-da8feeebdcb1)
+
 
 ## add more text to the same paragraph
 ```javascript
@@ -163,7 +169,8 @@ textBlock.add(
 ```
 
 This is what you should see :     
-![preview](https://felixmariotto.s3.eu-west-3.amazonaws.com/three-mesh-ui-github/07.jpg)
+![07](https://github.com/user-attachments/assets/cf0db4d9-4552-4392-b37a-8b3557d6b55c)
+
 
 ## that's it
 
